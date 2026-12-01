@@ -1,6 +1,6 @@
 cask "moonframe-pilot" do
-  version "1.8.0"
-  sha256 "3aab8ddc145820805ed50c827259d0a6ede3f8b456ca3256f36c96439aab887f"
+  version "1.9.0"
+  sha256 "5b7c8387de9a370bf72907e6554ccd5fe9aa33862dc5270fc76359a01e39722c"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Pilot-#{version}-universal-apple-darwin.zip"
   name "Pilot"
