@@ -1,6 +1,6 @@
 cask "moonframe-workbench" do
-  version "1.9.0"
-  sha256 "06a2f8a4dbdd7663a8cad1cb519a1f653f47e42ff48d1040f5bc32af834582a6"
+  version "1.10.0"
+  sha256 "cc95e13a7338872886602e88f0dc007a810a49298030cbf50e8b74ee575e7c25"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Workbench-#{version}-universal-apple-darwin.zip"
   name "Workbench"
