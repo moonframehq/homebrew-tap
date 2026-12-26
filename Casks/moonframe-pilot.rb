@@ -1,12 +1,13 @@
 cask "moonframe-pilot" do
-  version "1.10.0"
-  sha256 "ea2278a0a4b9353316d0f509b756a7d2370dd1824c49361a82c7320922a2bbae"
+  version "1.11.43"
+  sha256 "7865fa4ebf06cf0cebb1f1481364c6f23572137e6d326f0258350a9474f55e60"
 
-  url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Pilot-#{version}-universal-apple-darwin.zip"
+  url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Pilot-#{version}-universal-apple-darwin.dmg"
   name "Pilot"
   desc "Desktop app for the pi coding agent"
   homepage "https://github.com/moonframehq/moonframe/tree/main/examples/pilot"
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Pilot.app"

@@ -1,12 +1,13 @@
 cask "moonframe-hangar" do
-  version "1.10.0"
-  sha256 "c822180e070bb9ab7e644b1e7a44057b9da038b09b849fd6617626ee73eb0432"
+  version "1.11.43"
+  sha256 "58196afce34c550e47b0414e2905f419f54888b40bf800ce5082d53618547ae9"
 
-  url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Hangar-#{version}-universal-apple-darwin.zip"
+  url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Hangar-#{version}-universal-apple-darwin.dmg"
   name "Hangar"
   desc "Parallel coding agents on one repository, each in a worktree of its own"
   homepage "https://github.com/moonframehq/moonframe/tree/main/examples/hangar"
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Hangar.app"
