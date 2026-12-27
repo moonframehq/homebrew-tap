@@ -1,8 +1,8 @@
 cask "moonframe-simple" do
-  version "1.11.82"
-  sha256 "4606ad47a769051dd73562f197a478aa62d866a29f10d04c5932e6d0ec55c384"
+  version "1.11.84"
+  sha256 "1d25e711124382c66b4131bff71e4fbb231831e5ba80f67ef698dbb253af2583"
 
-  url "https://github.com/moonframehq/moonframe/releases/download/simple-v#{version}/Simple-#{version}-universal-apple-darwin.dmg"
+  url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Simple-#{version}-universal-apple-darwin.dmg"
   name "Simple"
   desc "Small chat whose agent builds the window you need beside it"
   homepage "https://github.com/moonframehq/moonframe/tree/main/examples/simple"

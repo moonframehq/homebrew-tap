@@ -1,6 +1,6 @@
 cask "moonframe-hangar" do
-  version "1.11.75"
-  sha256 "8c62b581608df9bfb4f4d97a8965e24547258d86f6a747af26529b2ca72d1fe5"
+  version "1.11.84"
+  sha256 "9b7a6aac00e5a0deb5a357a2eb5e8eebaf5a4400161b4aede3bf35460f16078f"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Hangar-#{version}-universal-apple-darwin.dmg"
   name "Hangar"

@@ -1,6 +1,6 @@
 cask "moonframe-cairn" do
-  version "1.11.75"
-  sha256 "3934b3b0a6d699589d159a33981fc57e2e8795d180c5bfa7884481f67090999a"
+  version "1.11.84"
+  sha256 "5f51faca550103e56fe03471c574976478b38de6fbfd229adcf5bf63267d14cd"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Cairn-#{version}-universal-apple-darwin.dmg"
   name "Cairn"
