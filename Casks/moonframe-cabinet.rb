@@ -1,6 +1,6 @@
 cask "moonframe-cabinet" do
-  version "1.11.84"
-  sha256 "ac05addb1e56606afc289fd6a3c12ef9f65ff60f07299c8955b5fcb779d17660"
+  version "1.11.95"
+  sha256 "f6829207ffaf514818bdc031f62e291795a83936e34fc88b72fabd3dc65ffcb0"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Cabinet-#{version}-universal-apple-darwin.dmg"
   name "Cabinet"
