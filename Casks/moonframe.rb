@@ -1,6 +1,6 @@
 cask "moonframe" do
-  version "1.11.125"
-  sha256 "39faf478f5e1878c6a74562bd19b34c7c310ae6f4a35fabf2eb6c13152248a1f"
+  version "1.11.126"
+  sha256 "2bc3952fd52ce951ce7af2fb2379c3996be88ac6716e25cae330afc9bf3443ac"
 
   url "https://github.com/moonframehq/moonframe/releases/download/v#{version}/Moonframe-#{version}-universal-apple-darwin.dmg"
   name "Moonframe"
