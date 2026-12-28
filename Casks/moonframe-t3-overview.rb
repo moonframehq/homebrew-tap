@@ -1,6 +1,6 @@
 cask "moonframe-t3-overview" do
-  version "1.11.131"
-  sha256 "f58f4633aaf4ec029e7ae2bc8a43b679b25507d716fae3ccd54a317f0392cef1"
+  version "1.11.133"
+  sha256 "220e6f15acb836fcad4262b4f2cde3540f10b65f1ad5956cb96f25b42906f2fe"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/T3-Overview-#{version}-universal-apple-darwin.dmg"
   name "T3 Overview"
