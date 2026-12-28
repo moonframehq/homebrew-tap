@@ -1,6 +1,6 @@
 cask "moonframe-sessions" do
-  version "1.11.115"
-  sha256 "c0cb4a8728dabc83a12d700af9d404e4cb9ecf209f0d3c9eee6adcfdc6964289"
+  version "1.11.125"
+  sha256 "6aabf6b79b95f40ebd26c3083ede5ea32be4119b530f38165c8513060319fe10"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Sessions-#{version}-universal-apple-darwin.dmg"
   name "Sessions"
