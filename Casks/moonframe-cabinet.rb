@@ -1,8 +1,8 @@
 cask "moonframe-cabinet" do
-  version "1.11.160"
-  sha256 "c50a3dc1acfad5f30caec3fb41a1e3bad12cc4ce93981ef10e5f4961aceff807"
+  version "1.11.161"
+  sha256 "c2900ae3a82c49837aed666736a88c52d26eae77f77bb76eefc89098d1403d3c"
 
-  url "https://github.com/moonframehq/moonframe/releases/download/cabinet-v#{version}/Cabinet-#{version}-universal-apple-darwin.dmg"
+  url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Cabinet-#{version}-universal-apple-darwin.dmg"
   name "Cabinet"
   desc "File browser with four views, Quick Look, tabs and a storage map"
   homepage "https://github.com/moonframehq/moonframe/tree/main/examples/cabinet"
