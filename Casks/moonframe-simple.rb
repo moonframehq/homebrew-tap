@@ -1,6 +1,6 @@
 cask "moonframe-simple" do
-  version "1.11.203"
-  sha256 "7f6ff8a074a0db6358efabeb68b41edbaa43320e4297391c4459ecf231e4236b"
+  version "1.11.204"
+  sha256 "c73fb0da6f3a415991df620d0166c77b9f4bbcb3dfcb0946e3f4a8d7d8ff8af2"
 
   url "https://github.com/moonframehq/moonframe/releases/download/simple-v#{version}/Simple-#{version}-universal-apple-darwin.dmg"
   name "Simple"
