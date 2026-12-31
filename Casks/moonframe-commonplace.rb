@@ -1,6 +1,6 @@
 cask "moonframe-commonplace" do
-  version "1.11.213"
-  sha256 "0ec1510fb9bd176132ee70120d292c3de0cd0ff09ca12f420b91f132dd388e5c"
+  version "1.11.217"
+  sha256 "3fe90fd58f2bb5b663f0967db158a22fe41dd4ec199d4f8d2c76be758107f968"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Commonplace-#{version}-universal-apple-darwin.dmg"
   name "Commonplace"

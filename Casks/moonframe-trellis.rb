@@ -1,6 +1,6 @@
 cask "moonframe-trellis" do
-  version "1.11.213"
-  sha256 "03354a159351d174d21be63357c2524db582447462dd2192ab498efaad9ef27d"
+  version "1.11.217"
+  sha256 "6472d850d0514297998bdf9087a7aa82e2d3601eeee62f58685a7d38f5336025"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Trellis-#{version}-universal-apple-darwin.dmg"
   name "Trellis"
