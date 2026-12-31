@@ -1,6 +1,6 @@
 cask "moonframe-lantern" do
-  version "1.11.210"
-  sha256 "7bdb824936a01b66772f6d14dc502008874476a3d05a50af42f87fb10e59d4f1"
+  version "1.11.213"
+  sha256 "0afb944ec88c0a64cb1aeb0a69ddc5df992c3fd2f243cf102c89d446063eefde"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Lantern-#{version}-universal-apple-darwin.dmg"
   name "Lantern"
