@@ -1,6 +1,6 @@
 cask "moonframe-folio" do
-  version "1.11.238"
-  sha256 "e3521c3f83fd340e38ab4d6b260d1d02bcb88b7c821e0e1334563455ee2109b7"
+  version "1.11.239"
+  sha256 "dc65d4dd10f0808ea3a754230dc0bbec76c923a665fdbffe36a033babe5de7f7"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Folio-#{version}-universal-apple-darwin.dmg"
   name "Folio"
