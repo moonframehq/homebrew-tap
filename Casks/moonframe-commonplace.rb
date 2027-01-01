@@ -1,8 +1,8 @@
 cask "moonframe-commonplace" do
-  version "1.11.223"
-  sha256 "830ac2d7808e960382292b5ee9ba2f6b099b84ff2449447c7c489e2008f1a368"
+  version "1.11.239"
+  sha256 "6cf46a636d31e4acec430e1609f02de63ae0a36b024dd943773347414b02cdab"
 
-  url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Commonplace-#{version}-universal-apple-darwin.dmg"
+  url "https://github.com/moonframehq/moonframe/releases/download/commonplace-v#{version}/Commonplace-#{version}-universal-apple-darwin.dmg"
   name "Commonplace"
   desc "Second brain of markdown notes, sources and a wiki an LLM keeps"
   homepage "https://github.com/moonframehq/moonframe/tree/main/examples/commonplace"
