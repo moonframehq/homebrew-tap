@@ -1,6 +1,6 @@
 cask "moonframe-cinder" do
-  version "1.11.244"
-  sha256 "c3c8759dddb1e67ead0f44a46e8eea8fbe8a8a61fb4ec4dfa5de9d09f9f094ed"
+  version "1.11.246"
+  sha256 "883460148cb34ec1dc55a142de13a565a190c87169ee97d75426b80029db53f1"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Cinder-#{version}-universal-apple-darwin.dmg"
   name "Cinder"
