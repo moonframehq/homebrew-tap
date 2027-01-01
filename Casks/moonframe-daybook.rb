@@ -1,6 +1,6 @@
 cask "moonframe-daybook" do
-  version "1.11.246"
-  sha256 "4e372570b81a95f68213a6b0c489f86f524c6af2c83ae76c696b45a3fa837e66"
+  version "1.11.247"
+  sha256 "18d5f2c05b592f3f100160d05fe26ed3a8e9ee71859d10ef8322621b54bc9b61"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Daybook-#{version}-universal-apple-darwin.dmg"
   name "Daybook"
