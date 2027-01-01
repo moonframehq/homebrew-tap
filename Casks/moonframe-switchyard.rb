@@ -1,6 +1,6 @@
 cask "moonframe-switchyard" do
-  version "1.11.239"
-  sha256 "6b0b96e3eb922cdb613a943fb5e9d8e347b05f3c473af5af37a6a73bda2284af"
+  version "1.11.242"
+  sha256 "ee9bb1ab2439a71eb21595aada37bd964cf0605bb155d827d0b9a900dd6946f0"
 
   url "https://github.com/moonframehq/moonframe/releases/download/apps-v#{version}/Switchyard-#{version}-universal-apple-darwin.dmg"
   name "Switchyard"
